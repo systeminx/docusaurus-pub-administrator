@@ -1,0 +1,1016 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lato:wght@400;700&display=swap');
+
+:root {
+  --ifm-font-family-base: 'Lato', 'IBM Plex Sans', Arial, sans-serif;
+  --ifm-heading-font-family: 'Lato', Arial, sans-serif;
+  --ifm-font-size-base: 16px;
+  --ifm-line-height-base: 1.6;
+  --ifm-color-primary: #1a5fa8;
+  --ifm-color-primary-dark: #175694;
+  --ifm-color-primary-darker: #15508c;
+  --ifm-color-primary-darkest: #0f3d6e;
+  --ifm-color-primary-light: #1d68bb;
+  --ifm-color-primary-lighter: #1f6ec3;
+  --ifm-color-primary-lightest: #2a7fd4;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --ifm-navbar-background-color: #0d1f3c;
+  --ifm-navbar-link-color: #d0d8e8;
+  --ifm-navbar-link-hover-color: #ffffff;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #4a9fd4;
+  --ifm-color-primary-dark: #2d8ec6;
+  --ifm-color-primary-darker: #2484bb;
+  --ifm-color-primary-darkest: #1a6a99;
+  --ifm-color-primary-light: #64afe0;
+  --ifm-color-primary-lighter: #72b8e5;
+  --ifm-color-primary-lightest: #93c9ec;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* ── Typography (matching MadCap Styles.css) ── */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--ifm-heading-font-family);
+}
+
+h1 {
+   font-family: 'Lato', sans-serif;
+  font-weight: normal;
+  color: #003c8a;
+  font-size: 36px;
+  line-height: 36px;
+  letter-spacing: -1px;
+}
+
+h2 {
+     font-family: 'Lato', sans-serif;
+
+  color: #003c8a;
+  line-height: 32px;
+  font-weight: normal;
+  margin-bottom: 10px;
+  margin-top: 50px;
+  font-size: 28px;
+}
+
+h3 {
+   font-family: 'Lato', sans-serif;
+color: #003c8a;
+  font-size: 24px;
+  font-weight: normal;
+}
+
+h4 {
+  font-weight: normal;
+  font-size: 22px;
+  color: #0b5cbf;
+}
+
+/* ── SecureAge Corporate Header (matches MadCap Home-Page.flmsp + Styles.css) ── */
+.sa-navigation {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  background: #FFF;
+  height: 60px;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #E4E7EC;
+}
+
+.sa-nav-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sa-navigation .sa-logo {
+  display: flex;
+  flex: 0 0 auto;
+  align-self: center;
+  align-items: center;
+  justify-content: flex-start;
+  height: 100%;
+}
+
+.sa-navigation .sa-logo img {
+  height: 29px;
+  width: auto;
+}
+
+.sa-navigation .sa-sidenav {
+  flex: 1 1 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.sa-navigation .sa-sidenav ul {
+  list-style: none;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  padding: 0;
+  margin: 0;
+  gap: 20px;
+}
+
+.sa-navigation .sa-sidenav ul li {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.sa-navigation .sa-sidenav ul li a {
+  font-size: 16px;
+  line-height: 20px;
+  color: #101828;
+  text-decoration: none;
+}
+
+.sa-navigation .sa-sidenav ul li a:hover {
+  color: #0B5CBF;
+  text-decoration: none;
+}
+
+.sa-navigation .sa-actions {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+.sa-navigation .sa-actions ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  padding: 0;
+  margin: 0;
+  gap: 10px;
+}
+
+.sa-navigation .sa-actions ul li {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.sa-navigation .sa-actions ul li a.btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 16px;
+  line-height: 20px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.sa-navigation .sa-actions ul li a.btn-outline {
+  color: #0B5CBF;
+  background: #FFF;
+  border: 1px solid #0B5CBF;
+}
+
+.sa-navigation .sa-actions ul li a.btn-outline:hover {
+  background: #FFF;
+  color: #0B5CBF;
+  box-shadow: 0 0 0 1px #0B5CBF;
+}
+
+.sa-navigation .sa-actions ul li a.btn:not(.btn-outline) {
+  color: #FFF;
+  background: linear-gradient(to right, #2BC5EA, #0B5CBF);
+  border: 1px solid #0B5CBF;
+}
+
+.sa-navigation .sa-actions ul li a.btn:not(.btn-outline):hover {
+  background: linear-gradient(to right, #1AADD0, #055497);
+  border-color: #055497;
+  color: #FFF;
+}
+
+/* ── Offset page for fixed corporate header (60px) ── */
+#__docusaurus {
+  padding-top: 60px;
+}
+
+/* ── Navbar (KB nav bar) — sticks below the fixed white corporate nav ── */
+.navbar {
+  background-color: #0d1f3c;
+  box-shadow: none;
+  border-bottom: 1px solid #1e3560;
+  position: sticky !important;
+  top: 98px !important;
+  z-index: 9999 !important;
+}
+
+.navbar__title {
+  color: #ffffff;
+  font-weight: 400;
+  font-size: 1rem;
+}
+
+/* Vertically center content in the blue KB bar */
+.navbar {
+  height: 60px !important;
+  padding: 0 !important;
+}
+
+/* Anchor-jump offset (in-page TOC links, #heading URLs) — Docusaurus's default
+   scroll-margin-top only accounts for its own 60px navbar. Our custom
+   announcement bar + corporate nav push the navbar down to top: 98px, so the
+   real covered region at the top of the viewport is 98px + 60px = 158px.
+   Without this, clicking a heading link scrolls it to just 76px down, leaving
+   it hidden behind the fixed bars while the content below (e.g. a screenshot)
+   is what's actually visible. */
+.anchor {
+  scroll-margin-top: calc(158px + 1rem) !important;
+}
+
+.navbar__inner {
+  display: flex !important;
+  align-items: center !important;
+  height: 60px !important;
+  padding: 0 1rem !important;
+}
+
+.navbar__brand {
+  display: flex !important;
+  align-items: center !important;
+  height: 60px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.navbar__logo {
+  display: flex !important;
+  align-items: center !important;
+}
+
+.navbar__logo img {
+  height: auto;
+  max-height: 36px;
+  width: auto;
+}
+
+/* ── Announcement bar ── */
+div[class*='announcementBar'] {
+  background-color: #0d1f3c !important;
+  color: #ffffff !important;
+  font-size: 0.875rem;
+  padding: 8px 16px;
+}
+
+div[class*='announcementBar'] a {
+  color: #7eb8e8;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+div[class*='announcementBar'] a:hover {
+  text-decoration: underline;
+}
+
+div[class*='announcementBarContent']::before {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: #22c55e;
+  border-radius: 50%;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+div[class*='announcementBar'] button {
+  color: #ffffff;
+  opacity: 0.7;
+}
+
+div[class*='announcementBar'] button:hover {
+  opacity: 1;
+}
+
+/* ── Right-side table of contents ── */
+/* Offset the sticky TOC so it clears the announcement bar + navbar */
+.table-of-contents {
+  margin-top: 70px;
+  padding-top: 50px;
+  position: sticky;
+}
+
+/* ── Table styling (matching MadCap table.css) ── */
+.theme-doc-markdown table {
+  border-collapse: collapse !important;
+  border-spacing: 0 !important;
+  width: 100% !important;
+  margin: 1rem 0 !important;
+  font-family: 'Lato', sans-serif !important;
+  font-size: 16px !important;
+}
+
+.theme-doc-markdown table thead {
+  background-color: #011b4a !important;
+}
+
+.theme-doc-markdown table thead th,
+.theme-doc-markdown thead th {
+  background-color: #011b4a !important;
+  color: #ffffff !important;
+  font-family: 'Lato', sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  padding: 2px 5px !important;
+  text-align: left !important;
+  border: none !important;
+}
+
+.theme-doc-markdown table thead th p {
+  color: #ffffff !important;
+  font-family: 'Lato', sans-serif !important;
+  font-size: 16px !important;
+  margin: 0 !important;
+}
+
+.theme-doc-markdown table tbody tr {
+  border-bottom: 1px solid #011b4a !important;
+}
+
+.theme-doc-markdown table tbody tr:last-child {
+  border-bottom: none !important;
+}
+
+.theme-doc-markdown table tbody td,
+.theme-doc-markdown tbody td {
+  padding: 5px 10px !important;
+  font-family: 'Lato', sans-serif !important;
+  font-size: 16px !important;
+  vertical-align: middle !important;
+  border: none !important;
+}
+
+.theme-doc-markdown table tbody td p {
+  font-family: 'Lato', sans-serif !important;
+  font-size: 16px !important;
+  margin: 0 !important;
+}
+
+/* Override Docusaurus default table borders */
+.theme-doc-markdown table,
+.theme-doc-markdown table tbody tr td {
+  border-color: transparent !important;
+}
+
+.theme-doc-markdown table tbody tr {
+  background-color: transparent !important;
+}
+
+/* ── Image sizing ── */
+/* Most MadCap images use style="width: 90%" — replicate that globally */
+.theme-doc-markdown img {
+  max-width: 90%;
+  height: auto;
+  display: block;
+  margin: 16px 0;
+}
+img.width600px { max-width: 600px; width: 100%; }
+img.width500px { max-width: 500px; width: 100%; }
+img.width400px { max-width: 400px; width: 100%; }
+img.svg-icon   { width: 32px; height: 32px; vertical-align: middle; display: inline; margin: 0; }
+
+/* Inline icon images — marked with #icon suffix by migration script */
+img[src$="#icon"] {
+  display: inline-block !important;
+  width: 3% !important;
+  height: auto !important;
+  max-width: none !important;
+  vertical-align: middle !important;
+  margin: 0 2px !important;
+}
+
+/* ── Sidebar (Side-Navigation.flskn) ── */
+:root {
+  --doc-sidebar-width: 400px;
+}
+
+.theme-doc-sidebar-container {
+  background-color: #F6F7F9 !important;
+  width: var(--doc-sidebar-width) !important;
+  min-width: var(--doc-sidebar-width) !important;
+  align-self: stretch !important;
+}
+
+nav.menu {
+  background-color: #F6F7F9 !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  padding: 10px 20px 10px 20px !important;
+  scrollbar-width: thin;
+  scrollbar-color: #D0D5DD #F6F7F9;
+}
+
+nav.menu::-webkit-scrollbar { width: 5px; }
+nav.menu::-webkit-scrollbar-track { background: #F6F7F9; }
+nav.menu::-webkit-scrollbar-thumb { background-color: #D0D5DD; border-radius: 3px; }
+
+/* All menu links — 1st level */
+.menu__link {
+  font-family: 'Lato', sans-serif !important;
+  font-size: 16px !important;
+  color: #475467 !important;
+  line-height: 1.3em !important;
+  border-radius: 3px !important;
+  padding: 8px 16px !important;
+  margin-left: 8px !important;
+  text-decoration: none !important;
+  background: none !important;
+}
+
+.menu__link:hover {
+  background-color: #E8EAEE !important;
+  color: #101828 !important;
+}
+
+.menu__link--active {
+  background-color: #E8EAEE !important;
+  color: #101828 !important;
+}
+
+/* Category collapsible row */
+.menu__list-item-collapsible {
+  border-radius: 3px !important;
+  display: flex !important;
+  align-items: center !important;
+  background: none !important;
+}
+
+.menu__list-item-collapsible:hover {
+  background-color: #E8EAEE !important;
+}
+
+.menu__link--sublist,
+.menu__link--sublist-caret {
+  flex: 1 !important;
+  color: #475467 !important;
+  background: none !important;
+  margin-left: 8px !important;
+  padding: 8px 16px 8px 16px !important;
+}
+
+.menu__link--sublist:hover,
+.menu__link--sublist-caret:hover {
+  background: none !important;
+  color: #101828 !important;
+}
+
+/* ── Custom expand/collapse icons ── */
+/* Expanded state → caret.png */
+.menu__caret {
+  flex-shrink: 0 !important;
+  width: 20px !important;
+  height: 20px !important;
+  min-width: 20px !important;
+  margin-right: 6px !important;
+  padding: 0 !important;
+  border: none !important;
+  background-color: transparent !important;
+  background-image: url('/img/caret.png') !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: 14px 14px !important;
+}
+
+/* Hide default CSS triangle */
+.menu__caret::before {
+  display: none !important;
+  content: none !important;
+}
+
+/* Non-linked categories have no separate caret button — use ::after on the link itself */
+.menu__link--sublist-caret {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding-right: 0 !important;
+}
+
+.menu__link--sublist-caret::after {
+  content: '' !important;
+  display: block !important;
+  flex-shrink: 0 !important;
+  width: 20px !important;
+  height: 20px !important;
+  min-width: 20px !important;
+  margin-right: 6px !important;
+  background: url('/img/download.png') center / 14px 14px no-repeat !important;
+  transition: none !important;
+  transform: none !important;
+}
+
+/* Ensure all non-linked categories have no right padding regardless of nesting level */
+[class*='menu__link--sublist-caret'] {
+  padding-right: 0 !important;
+}
+
+/* Expanded state */
+.menu__list-item:not(.menu__list-item--collapsed) > .menu__list-item-collapsible > .menu__link--sublist-caret::after {
+  background-image: url('/img/caret.png') !important;
+}
+
+/* Collapsed state → download.png */
+.menu__list-item--collapsed .menu__caret {
+  background-image: url('/img/download.png') !important;
+}
+
+/* Non-linked category label button — give it flex so the caret button is visible beside it */
+.menu__button {
+  flex: 1 !important;
+  text-align: left !important;
+  background: none !important;
+  border: none !important;
+  padding: 8px 8px 8px 24px !important;
+  color: #475467 !important;
+  font-size: var(--ifm-font-size-base) !important;
+  font-family: var(--ifm-font-family-base) !important;
+  cursor: pointer !important;
+}
+
+/* 2nd level */
+.menu__list .menu__list .menu__link {
+  margin-left: 12px !important;
+  padding-left: 22px !important;
+  padding-right: 16px !important;
+  padding-top: 8px !important;
+  padding-bottom: 8px !important;
+}
+
+/* 3rd level */
+.menu__list .menu__list .menu__list .menu__link {
+  margin-left: 24px !important;
+  padding-left: 12px !important;
+  padding-right: 6px !important;
+}
+
+/* 4th level */
+.menu__list .menu__list .menu__list .menu__list .menu__link {
+  margin-left: 28px !important;
+  padding-left: 22px !important;
+  padding-right: 6px !important;
+}
+
+/* Non-linked categories at any nesting level — must come after level rules to win specificity */
+.menu__list .menu__list .menu__link.menu__link--sublist-caret,
+.menu__list .menu__list .menu__list .menu__link.menu__link--sublist-caret {
+  padding-right: 0 !important;
+}
+
+/* ── Breadcrumb → h1 spacing ── */
+.theme-doc-breadcrumbs {
+  margin-top: 1rem !important;
+  margin-bottom: 1rem !important;
+}
+
+.theme-doc-markdown h1:first-child,
+article h1:first-child {
+  margin-top: 1rem !important;
+}
+
+/* Last updated date — pill style, left-aligned, no italic */
+.theme-last-updated,
+[class*='lastUpdated'] {
+  display: inline-flex !important;
+  align-items: center !important;
+  font-style: normal !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  color: #1a5fa8 !important;
+  background-color: #ede9f7 !important;
+  border: 1px solid #d4c8f0 !important;
+  border-radius: 999px !important;
+  padding: 3px 14px !important;
+  margin-top: 1.25rem !important;
+}
+
+.theme-last-updated b,
+[class*='lastUpdated'] b {
+  font-weight: 500 !important;
+  margin-right: 3px !important;
+}
+
+/* Hide dev-mode "Simulated during dev for better perf" sub-note */
+.theme-last-updated div,
+[class*='lastUpdated'] div {
+  display: none;
+}
+
+/* Hide last updated on home page (pages with quickGrid) */
+.docs-doc:has(.quickGrid) .theme-last-updated,
+.docs-doc:has(.quickGrid) [class*='lastUpdated'] {
+  display: none !important;
+}
+
+/* ── Pagination (Previous / Next) ── */
+.pagination-nav {
+  gap: 16px !important;
+}
+
+.pagination-nav__link {
+  border-radius: 16px !important;
+  border: 1px solid #d0d5dd !important;
+  flex: 1 !important;
+}
+
+/* ── Support banner — match radius and full width ── */
+.support-banner {
+  border-radius: 16px !important;
+}
+
+/* Wrap paginator + banner in a consistent left-aligned column */
+.docItemContainer > .pagination-nav,
+.docItemContainer + .support-banner {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+/* Last updated — pill style, no italics */
+.theme-last-updated {
+  display: inline-block !important;
+  font-size: 13px !important;
+  color: #1a5fa8 !important;
+  background-color: #f2f4f7 !important;
+  border: none !important;
+  border-radius: 999px !important;
+  padding: 3px 12px !important;
+}
+
+.theme-last-updated b,
+.theme-last-updated time {
+  font-weight: normal !important;
+}
+
+/* Override EditMetaRow CSS module — remove italic, force left-align, match banner edge */
+.theme-doc-footer-edit-meta-row [class*='lastUpdated'] {
+  font-style: normal !important;
+  text-align: left !important;
+  margin-top: 24px !important;
+  background: none !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+.theme-doc-footer-edit-meta-row {
+  justify-content: flex-start !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.theme-doc-footer-edit-meta-row .col {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.theme-doc-footer-edit-meta-row .col:last-child {
+  flex: 0 0 auto !important;
+  max-width: none !important;
+  text-align: left !important;
+}
+
+/* ── Footer ── */
+.footer {
+  background-color: #0d1f3c !important;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.footer__copyright {
+  font-size: 0.875rem;
+  color: #ffffff;
+}
+
+/* ── Homepage card grid (matching MadCap home-tiles style) ── */
+.homepage-card-grid ul,
+.homepage-card-grid li {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.homepage-card-grid li::before {
+  display: none;
+}
+
+.homepage-card-grid a {
+  color: #0B5CBF;
+  text-decoration: none;
+  font-size: 15px;
+  display: block;
+  padding: 3px 0;
+}
+
+.homepage-card-grid a:hover {
+  text-decoration: underline;
+}
+
+/* ── Support Banner ── */
+.support-banner {
+  background: #011B4A;
+  border-radius: 16px;
+  padding: 40px;
+  margin: 40px 0 24px 0;
+}
+.support-banner__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+.support-banner__pill {
+  display: inline-block;
+  padding: 4px 16px;
+  border: 1.5px solid rgba(255,255,255,0.4);
+  border-radius: 999px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+.support-banner__heading {
+  font-size: 26px !important;
+  font-weight: 700 !important;
+  color: #fff !important;
+  margin: 0 0 10px 0 !important;
+  border: none !important;
+}
+.support-banner__subtext {
+  font-size: 15px;
+  color: rgba(255,255,255,0.75);
+  margin: 0 0 16px 0;
+}
+.support-banner__note {
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+  margin: 16px 0 0 0;
+}
+.support-banner__note a {
+  color: rgba(255,255,255,0.75);
+  text-decoration: underline;
+}
+.support-banner__note a:hover { color: #fff; }
+.support-banner__btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background: #fff;
+  color: #011B4A !important;
+  font-size: 15px;
+  font-weight: 400;
+  border-radius: 8px;
+  text-decoration: none !important;
+  border: none;
+  white-space: nowrap;
+  box-shadow: 0 0 20px rgba(255,255,255,0.25);
+}
+.support-banner__btn:hover {
+  background: #F0F4FF;
+  color: #011B4A !important;
+  text-decoration: none !important;
+  box-shadow: 0 0 28px rgba(255,255,255,0.4);
+}
+
+/* Images inside admonition blocks stay inline (e.g. arrow icons in notes) */
+.alert img {
+  display: inline !important;
+  vertical-align: middle !important;
+  max-width: none !important;
+  height: 1em !important;
+  width: auto !important;
+  margin: 0 2px !important;
+}
+
+/* ── Note admonition — brand blue ── */
+/* Docusaurus v4 renders :::note as alert--secondary (not alert--info) */
+.alert--secondary {
+  --ifm-alert-background-color: #e8f0fb !important;
+  --ifm-alert-border-color: #1a5fa8 !important;
+  --ifm-alert-color: #0d1f3c !important;
+  background-color: #e8f0fb !important;
+  border-left: 4px solid #1a5fa8 !important;
+  color: #0d1f3c !important;
+}
+
+.alert--secondary [class*='admonitionHeading'],
+.alert--secondary .admonition-heading {
+  color: #1a5fa8 !important;
+}
+
+.alert--secondary svg {
+  fill: #1a5fa8 !important;
+}
+
+/* ── Search (matching MadCap Side-Navigation skin) ── */
+
+/* Search input field */
+.navbar__search-input {
+  font-family: 'Lato', sans-serif !important;
+  color: #475467 !important;
+  background-color: #ffffff !important;
+  border-radius: 3px !important;
+  width: 420px;
+  transition: width 0.2s ease;
+}
+.navbar__search-input:focus {
+  width: 520px;
+}
+
+/* Ctrl+K shortcut hint in search bar */
+.navbar__search kbd,
+[class*='searchBar'] kbd,
+.DocSearch-Button-Keys kbd,
+.DocSearch-Button-Key {
+  color: #1a5fa8 !important;
+  border-color: #1a5fa8 !important;
+  background: transparent !important;
+}
+.navbar__search-input::placeholder {
+  color: #a0aec0;
+  font-family: 'Lato', sans-serif;
+}
+
+/* Results dropdown panel */
+[class*='searchResultsPopover'],
+.dropdownMenu_node_modules,
+ul[class*='searchResultsList'] {
+  font-family: 'Lato', sans-serif !important;
+  color: #011B4A !important;
+  border: 1px solid #d0d3d5 !important;
+  border-radius: 3px !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1) !important;
+}
+
+/* All text inside the dropdown (including warning/info messages) */
+[class*='searchResultsPopover'] *,
+[class*='searchNoResult'],
+[class*='searchIndexUnavailable'],
+[class*='noResults'] {
+  color: #011B4A !important;
+}
+
+/* Result item title */
+[class*='searchResultItem'] a,
+[class*='hitTitle'],
+.search-result-match a {
+  font-family: 'Lato', sans-serif !important;
+  color: #1a5fa8 !important;
+  font-size: 15px !important;
+  text-decoration: none !important;
+}
+[class*='searchResultItem'] a:hover,
+[class*='hitTitle']:hover {
+  text-decoration: underline !important;
+  color: #1550a0 !important;
+}
+
+/* Result item path / breadcrumb */
+[class*='searchResultItemPath'],
+[class*='hitPath'] {
+  font-family: 'Lato', sans-serif !important;
+  color: #475467 !important;
+  font-size: 12px !important;
+}
+
+/* Result item abstract / snippet */
+[class*='searchResultItemSummary'],
+[class*='hitSnippet'],
+.search-result-match {
+  font-family: 'Lato', sans-serif !important;
+  font-size: 1em !important;
+  color: #475467 !important;
+}
+
+/* Highlighted match */
+[class*='searchResultItem'] mark,
+.search-result-match mark {
+  background: #e8f0fb !important;
+  color: #1a5fa8 !important;
+  border-radius: 2px;
+  padding: 0 2px;
+}
+
+/* "No results" message */
+[class*='searchNoResult'] {
+  font-family: 'Lato', sans-serif !important;
+  color: #475467 !important;
+}
+
+/* ── Mobile collapsible sidebar (hamburger menu) ── */
+.navbar-sidebar {
+  background-color: #F6F7F9 !important;
+}
+
+/* Top brand strip inside the mobile sidebar — match the KB navbar */
+.navbar-sidebar__brand {
+  background-color: #0d1f3c !important;
+  border-bottom: 1px solid #1e3560 !important;
+}
+
+/* Back button text colour */
+.navbar-sidebar__back {
+  background-color: #F6F7F9 !important;
+  color: #475467 !important;
+  font-family: 'Lato', sans-serif !important;
+  font-size: 15px !important;
+  border-bottom: 1px solid #E4E7EC !important;
+}
+
+/* Menu items area */
+.navbar-sidebar__items {
+  background-color: #F6F7F9 !important;
+}
+
+.navbar-sidebar__item {
+  background-color: #F6F7F9 !important;
+}
+
+/* The close (×) button */
+.navbar-sidebar__close {
+  color: #ffffff !important;
+}
+
+/* ── Mobile responsive overrides (≤996px) ── */
+@media (max-width: 996px) {
+  /* Hide announcement bar on mobile — both display and height variable */
+  div[class*='announcementBar'],
+  #__docusaurus-base-url-issue-banner {
+    display: none !important;
+    height: 0 !important;
+    overflow: hidden !important;
+  }
+
+  :root {
+    --docusaurus-announcement-bar-height: 0px !important;
+  }
+
+  /* Navbar sits at the very top when announcement bar is gone */
+  .navbar {
+    top: 0 !important;
+  }
+
+  /* Custom bars are hidden on mobile — only the 60px navbar covers the top now */
+  .anchor {
+    scroll-margin-top: calc(60px + 1rem) !important;
+  }
+
+  /* Hide the "SecureAge Central Knowledge base" title text — logo only */
+  .navbar__title {
+    display: none !important;
+  }
+
+  /* Search: collapse the wide text input, keep only the icon button */
+  .navbar__search-input {
+    width: 0 !important;
+    min-width: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    background: transparent !important;
+    transition: none !important;
+  }
+
+  /* Search icon button — size and align it neatly in the navy bar */
+  .navbar__search button,
+  button[class*='searchBarButton'] {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 36px !important;
+    height: 36px !important;
+    padding: 0 !important;
+    border-radius: 6px !important;
+    background-color: rgba(255, 255, 255, 0.12) !important;
+    border: none !important;
+    color: #ffffff !important;
+    cursor: pointer !important;
+  }
+
+  .navbar__search button svg,
+  button[class*='searchBarButton'] svg {
+    width: 18px !important;
+    height: 18px !important;
+    fill: #ffffff !important;
+  }
+
+  /* Hamburger toggle button */
+  .navbar__toggle {
+    color: #ffffff !important;
+    margin-left: 0.25rem !important;
+  }
+}

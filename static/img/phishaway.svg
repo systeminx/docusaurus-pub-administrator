@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 235.71 25.09">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        letter-spacing: -.07em;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7 {
+        font-size: 18px;
+      }
+
+      .cls-2, .cls-5, .cls-7 {
+        font-family: Inter-Medium, Inter;
+        font-weight: 500;
+      }
+
+      .cls-3 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-3, .cls-4, .cls-6 {
+        font-family: Inter18pt-Light, 'Inter 18pt';
+        font-weight: 300;
+      }
+
+      .cls-4 {
+        letter-spacing: 0em;
+      }
+
+      .cls-8 {
+        font-family: Inter18pt-SemiBold, 'Inter 18pt';
+        font-size: 21px;
+        font-weight: 600;
+      }
+
+      .cls-7 {
+        letter-spacing: -.02em;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <text class="cls-1" transform="translate(0 18.14)"><tspan class="cls-5" x="0" y="0">Phish</tspan><tspan class="cls-2" x="47.3" y="0">A</tspan><tspan class="cls-5" x="58.67" y="0">w</tspan><tspan class="cls-7" x="73.52" y="0">a</tspan><tspan class="cls-5" x="83.41" y="0">y</tspan><tspan class="cls-8" x="93.6" y="0"> </tspan><tspan class="cls-6" x="98.77" y="0">Kn</tspan><tspan class="cls-3" x="120.65" y="0">o</tspan><tspan class="cls-6" x="130.77" y="0">wledge </tspan><tspan class="cls-4" x="195.85" y="0">b</tspan><tspan class="cls-6" x="206.68" y="0">ase</tspan></text>
+  </g>
+</svg>

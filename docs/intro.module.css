@@ -1,0 +1,137 @@
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 1.5rem;
+  width: 100%;
+}
+
+/* MadCap: div.home-tiles > div — float left, padding 2%, border, border-radius 3px */
+.card {
+  float: left;
+  box-sizing: border-box;
+  padding: 2%;
+  border: 1px solid #D0D5DD;
+  border-top: 4px solid #011B4A;
+  border-radius: 3px;
+  margin-bottom: 2%;
+  background: #ffffff;
+}
+
+/* MadCap: nth-child widths: 32% / 32% margin-left 2% / 32% margin-left 2% */
+.card:nth-child(1) { width: 32%; margin-left: 0%; }
+.card:nth-child(2) { width: 32%; margin-left: 2%; }
+.card:nth-child(3) { width: 32%; margin-left: 2%; }
+.card:nth-child(4) { width: 32%; margin-left: 0%; }
+.card:nth-child(5) { width: 32%; margin-left: 2%; }
+.card:nth-child(6) { width: 32%; margin-left: 2%; }
+
+[data-theme='dark'] .card {
+  background: var(--ifm-card-background-color);
+  border-color: #333;
+  border-top-color: #1a5fa8;
+}
+
+/* MadCap: div.home-tiles-layout img { width: 40px } */
+.cardIcon {
+  margin-bottom: 0.5rem;
+}
+
+.cardIcon img {
+  width: 32px;
+  height: 32px;
+}
+
+/* Quick Links boxes — MadCap home-tiles blue-border, no icon, three per row */
+.quickCard {
+  float: left;
+  box-sizing: border-box;
+  width: 32%;
+  padding: 2%;
+  border: 1px solid #D0D5DD;
+  border-top: 4px solid #011B4A;
+  border-radius: 3px;
+  margin-bottom: 2%;
+  background: #ffffff;
+}
+
+.quickCard:nth-child(1) { margin-left: 0%; }
+.quickCard:nth-child(2) { margin-left: 2%; }
+.quickCard:nth-child(3) { margin-left: 2%; }
+
+.quickGrid {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+  width: 100%;
+}
+
+@media (max-width: 996px) {
+  .quickCard:nth-child(odd)  { width: 49%; margin-left: 0%; }
+  .quickCard:nth-child(even) { width: 49%; margin-left: 2%; }
+}
+
+@media (max-width: 600px) {
+  .quickCard,
+  .quickCard:nth-child(n) {
+    width: 100%;
+    margin-left: 0;
+    margin-bottom: 5%;
+  }
+}
+
+[data-theme='dark'] .quickCard {
+  background: var(--ifm-card-background-color);
+  border-color: #333;
+  border-top-color: #1a5fa8;
+}
+
+.quickCard h3 {
+  font-family: 'Lato', sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: #101828;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+  line-height: 24px;
+}
+
+/* MadCap .home-layout p: line-height 24px, margin 0 0 4px */
+.quickCard p {
+  line-height: 24px;
+  margin: 0 0 4px;
+}
+
+/* MadCap .home-layout p: line-height 24px, margin 0 0 4px */
+.card p {
+  line-height: 24px;
+  margin: 0 0 4px;
+}
+
+/* h3 inside card — scoped so it doesn't affect the page TOC */
+.card h3 {
+  font-family: 'Lato', sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: #101828;
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+  line-height: 1;
+}
+
+/* MadCap tablet: nth-child 1 = 49%, nth-child 2 = 49% margin 2% */
+@media (max-width: 996px) {
+  .card:nth-child(odd)  { width: 49%; margin-left: 0%; }
+  .card:nth-child(even) { width: 49%; margin-left: 2%; }
+}
+
+/* MadCap mobile: all 100% */
+@media (max-width: 600px) {
+  .card,
+  .card:nth-child(n) {
+    width: 100%;
+    margin-left: 0;
+    margin-bottom: 5%;
+  }
+}
